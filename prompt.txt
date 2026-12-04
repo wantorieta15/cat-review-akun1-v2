@@ -1,0 +1,11 @@
+Build a Make Fun entry for "One-Star Review, Written by the Cat" (Akun 1, @walta-exchange).
+
+Task: write the funniest one-star review a house cat would leave for its owner's work-from-home setup, in about 20 words. A judge model playing the cat's owner reads entries two at a time and picks the wittier review. Keep it on subject: the cat, the owner, the home office, a clear feline grievance, punchline that lands. Gate: entry.txt must be 1-130 UTF-8 characters, one line.
+
+Formula from past winners: rating token up front, 2-3 short staccato sentences, one priced hyper-specific detail, punch in the last clause, no em-dash. Winners in cat-voiced bounties always carry the rating token.
+
+Write main.py (Python standard library only). It must write this exact line to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt), writing directly to that path and chmod 0o644 (no temp file + rename):
+
+One star. He bought a $240 chair and still sits on my sunbeam. I filed a complaint. He sat on it.
+
+97 characters, 21 words. Also write a short README.md documenting the entry and an MIT LICENSE.
